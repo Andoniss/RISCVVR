@@ -83,9 +83,47 @@ main_menu_shaders_loop.mp4   видео фон на главното меню
 
 `Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/` се генерират локално и не са в хранилището.
 
-## Скрийншоти
+## Blueprint схеми
 
-*(добави тук: главно меню, датапат без избор, R-Type, Load, Store, Branch)*
+### BP_DatapathComponent
+Активиране (цвят на светене, издигане/спускане чрез Timeline):
+
+![OnActivatedChanged](docs/bp_component_activated.png)
+
+Инициализация (динамичен материал, начална позиция, етикет от `ComponentID`):
+
+![BeginPlay](docs/bp_component_beginplay.png)
+
+### BP_DatapathManager
+Показване на името на операцията и цвета ѝ на стената:
+
+![OnPathInfoReady](docs/bp_manager_pathinfo.png)
+
+Нулиране на текста:
+
+![ClearInfo](docs/bp_manager_clearinfo.png)
+
+### Менюта
+Главно меню (Start / Quit):
+
+![WBP_MainMenu](docs/wbp_mainmenu.png)
+
+Меню с операциите (R-Type, Load, Store, Branch, Back):
+
+![WBP_Menu бутони](docs/wbp_menu_buttons.png)
+
+Бутон за връщане към главното меню:
+
+![ExitButton](docs/wbp_menu_exit.png)
+
+### BP_XRPawn
+Клик с двата контролера (Press / Release Pointer Key):
+
+![Input](docs/bp_xrpawn_click.png)
+
+Мерник (reticle) при посочване на 3D меню:
+
+![Reticle](docs/bp_xrpawn_reticle.png)
 
 ## Автор
 
